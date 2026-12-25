@@ -1,0 +1,84 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data outputs & cache (keep directory structure)
+data/cache/*
+data/master/*
+data/reports/*
+data/processed/*
+data/raw/*
+data/mart/*
+data/macro/*
+data/global/*
+data/research/*
+data/derivatives/*
+data/*.duckdb
+scratch/
+!data/cache/.gitkeep
+!data/master/.gitkeep
+!data/reports/.gitkeep
+!data/processed/.gitkeep
+!data/raw/.gitkeep
+!data/mart/.gitkeep
+!data/macro/.gitkeep
+!data/global/.gitkeep
+!data/derivatives/.gitkeep
+
+# SQLite databases & transient runtime state
+*.db
+*.sqlite
+*.sqlite3
+
+# User private assets & screenshots
+投资组合/
+
+# Third-party copyrighted large documents & submodules
+李大霄/*.pdf
+李大霄/repo_alyosha/
+李大霄/repo_sherjy/
+
+# Logs & temp files
+*.log
+tmp/
+temp/
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
